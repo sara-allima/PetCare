@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PetCare • Horários Confirmados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="ph-fill ph-paw-print"></i>
+        </div>
+        <div>
+          <h1>PetCare</h1>
+          <span>Agendamento de PetShop</span>
+        </div>
+      </div>
+
+      <div class="header-badge">
+        <i class="ph ph-calendar-check"></i>
+        <span id="contador-agendamentos">3 confirmados</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Coluna Esquerda: Formulário com Data, Seleção de Horários por Turno, Nome do Pet e Nome do Dono -->
+    <section class="card form-section" aria-labelledby="form-title">
+      <div class="card-header">
+        <h2 id="form-title">Novo Agendamento</h2>
+        <p>Informe os dados para confirmar um horário.</p>
+      </div>
+
+      <form id="form-agendamento" class="appointment-form">
+        <div class="form-group">
+          <label for="data">Data</label>
+          <input type="date" id="data" name="data" required />
+        </div>
+
+        <!-- Seleção de Horários no modelo Manhã / Tarde / Noite -->
+        <div class="form-group">
+          <label>Horário</label>
+          <input type="hidden" id="horario" name="horario" required />
+
+          <div class="slots-container">
+            <div class="period-group">
+              <span class="period-label">Manhã</span>
+              <div class="slots-grid">
+                <button type="button" class="slot-btn" data-time="09:00">9:00</button>
+                <button type="button" class="slot-btn" data-time="10:00">10:00</button>
+                <button type="button" class="slot-btn" data-time="11:00">11:00</button>
+                <button type="button" class="slot-btn" data-time="12:00">12:00</button>
+              </div>
+            </div>
+
+            <div class="period-group">
+              <span class="period-label">Tarde</span>
+              <div class="slots-grid">
+                <button type="button" class="slot-btn" data-time="13:00">13:00</button>
+                <button type="button" class="slot-btn" data-time="14:00">14:00</button>
+                <button type="button" class="slot-btn" data-time="15:00">15:00</button>
+                <button type="button" class="slot-btn" data-time="16:00">16:00</button>
+                <button type="button" class="slot-btn" data-time="17:00">17:00</button>
+              </div>
+            </div>
+
+            <div class="period-group">
+              <span class="period-label">Noite</span>
+              <div class="slots-grid">
+                <button type="button" class="slot-btn" data-time="18:00">18:00</button>
+                <button type="button" class="slot-btn" data-time="19:00">19:00</button>
+                <button type="button" class="slot-btn" data-time="20:00">20:00</button>
+                <button type="button" class="slot-btn" data-time="21:00">21:00</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="pet-nome">Nome do Pet</label>
+          <input type="text" id="pet-nome" name="petNome" placeholder="Ex: Thor" required />
+        </div>
+
+        <div class="form-group">
+          <label for="dono-nome">Nome do Dono</label>
+          <input type="text" id="dono-nome" name="donoNome" placeholder="Ex: Mariana Silva" required />
+        </div>
+
+        <button type="submit" class="btn-primary">
+          <i class="ph-bold ph-check-circle"></i>
+          Confirmar Horário
+        </button>
+      </form>
+    </section>
+
+    <!-- Coluna Direita: Lista de Horários Confirmados -->
+    <section class="card list-section" aria-labelledby="list-title">
+      <div class="list-header">
+        <div>
+          <h2 id="list-title">Horários Confirmados</h2>
+          <p>Exemplos estáticos prontos para servirem de modelo no JS</p>
+        </div>
+      </div>
+
+      <ul id="lista-confirmados" class="appointments-list">
+        <!-- Exemplo 1 -->
+        <li class="appointment-item" data-id="1">
+          <div class="slot-datetime">
+            <span class="slot-date">12/12/2026</span>
+            <span class="slot-time">09:00</span>
+          </div>
+
+          <div class="slot-details">
+            <p class="pet-name"><i class="ph-fill ph-paw-print"></i> Mel</p>
+            <p class="owner-name"><i class="ph ph-user"></i> Carlos Eduardo</p>
+          </div>
+
+          <span class="confirmed-pill">Confirmado</span>
+        </li>
+
+        <!-- Exemplo 2 -->
+        <li class="appointment-item" data-id="2">
+          <div class="slot-datetime">
+            <span class="slot-date">12/12/2026</span>
+            <span class="slot-time">14:00</span>
+          </div>
+
+          <div class="slot-details">
+            <p class="pet-name"><i class="ph-fill ph-paw-print"></i> Mingau</p>
+            <p class="owner-name"><i class="ph ph-user"></i> Fernanda Costa</p>
+          </div>
+
+          <span class="confirmed-pill">Confirmado</span>
+        </li>
+
+        <!-- Exemplo 3 -->
+        <li class="appointment-item" data-id="3">
+          <div class="slot-datetime">
+            <span class="slot-date">13/12/2026</span>
+            <span class="slot-time">19:00</span>
+          </div>
+
+          <div class="slot-details">
+            <p class="pet-name"><i class="ph-fill ph-paw-print"></i> Bento</p>
+            <p class="owner-name"><i class="ph ph-user"></i> Lucas Mendes</p>
+          </div>
+
+          <span class="confirmed-pill">Confirmado</span>
+        </li>
+      </ul>
+
+      <!-- Estado vazio (exiba via JS quando a lista não tiver itens) -->
+      <div id="estado-vazio" class="empty-state hidden">
+        <i class="ph ph-calendar-x"></i>
+        <p>Nenhum horário confirmado no momento.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
