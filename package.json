@@ -1,8 +1,8 @@
 {
   "scripts": {
-    "server": "json-server server.json", // Inicializar API
-    "start": "webpack serve --mode development", // Inicializar aplicação
-    "build": "webpack --mode production" // Gerar arquivos de produção
+    "server": "json-server server.json",
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production"
   },
   "dependencies": {
     "dayjs": "^1.11.23",

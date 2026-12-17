@@ -26,10 +26,9 @@ module.exports = {
         })
     ],
 
-    devServer: { // Configura o servidor local
+    devServer: { // Configura o servidor 
         static: './dist',
         port: 8080,
         open: true
     }
-
 }
