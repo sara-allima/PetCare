@@ -1,10 +1,5 @@
 {
     "schedules": [
-        {
-            "id": "1",
-            "petname": "Andrósio",
-            "ownername": "Sara",
-            "hour": 13
-        }
+        
     ]
 }
