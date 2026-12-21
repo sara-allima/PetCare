@@ -1,4 +1,8 @@
 {
+  "name": "PetCare",
+  "description": "Aplicação web para agendamento em Petshop",
+  "author": "Sara Lima",
+
   "scripts": {
     "server": "json-server server.json",
     "start": "webpack serve --mode development",
