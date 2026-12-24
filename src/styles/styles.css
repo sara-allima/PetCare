@@ -211,6 +211,9 @@ body {
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: var(--transition);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .slot-btn:hover {
