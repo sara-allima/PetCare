@@ -9,4 +9,4 @@ import 'dayjs/locale/pt-br'
 dayjs.locale('pt-br')
 
 // JS
-import {  } from './modules/form/submit.js'
+import './modules/form/submit.js'

@@ -12,5 +12,5 @@ selectedDate.value = inputToday
 selectedDate.min = inputToday
 
 form.onsubmit = (event) => {
-    event.preventDefault() // Prevenir recarregamento da página quando enviar o forms
+    event.preventDefault() // Prevenir recarregamento da página quando enviar o forms  
 }
