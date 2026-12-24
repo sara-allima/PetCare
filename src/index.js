@@ -10,4 +10,4 @@ dayjs.locale('pt-br')
 
 // JS
 import './modules/form/submit.js'
-import './modules/schedules/available-schedules.js'
+import './modules/form/available-schedules.js'

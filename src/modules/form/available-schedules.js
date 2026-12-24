@@ -1,6 +1,7 @@
 // Função para mostrar os horários disponíveis
 import dayjs from 'dayjs'
 import { openingHours } from '../../utils/working-schedules.js'
+import { hourClick } from './hours-click.js'
 
 const schedulesContainer = document.getElementsByClassName('slots-grid')
 
@@ -27,6 +28,9 @@ export function hoursLoad() {
             schedulesContainer[2].append(hourDiv)
         }
     })
+
+    // Adicionando evento de click dinâmico nos horários
+    hourClick()
 }
 
 hoursLoad()
