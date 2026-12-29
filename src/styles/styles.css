@@ -216,7 +216,7 @@ body {
   align-items: center;
 }
 
-.slot-btn:hover {
+.abled:hover {
   background-color: var(--purple-soft);
   border-color: var(--purple-light);
   color: var(--purple-primary);
