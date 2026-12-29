@@ -1,8 +1,8 @@
 // Aplicando estilização para o momento de click no horário
 
 export function hourClick() {
-    // Seleciona todos os elementos que são horas
-    const hours = document.querySelectorAll('.slot-btn')
+    // Seleciona todos os elementos válidos
+    const hours = document.querySelectorAll('.abled')
 
     // Adiciona a estilização quando um elemento é clicado
     hours.forEach(( available ) => {

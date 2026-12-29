@@ -230,7 +230,7 @@ body {
   box-shadow: 0 3px 10px rgba(110, 61, 156, 0.25);
 }
 
-/* Estado indisponível / já agendado (para quando você bloquear via JS) */
+/* Estado indisponível / já agendado ou passado (para quando você bloquear via JS) */
 .slot-btn.disabled,
 .slot-btn:disabled {
   opacity: 0.45;
